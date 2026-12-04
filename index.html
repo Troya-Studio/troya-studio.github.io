@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troya Studio — Cyber Scrap Shredder</title>
+<meta name="description" content="Troya Studio'nun yeni oyunu Cyber Scrap Shredder: hurdayı öğüt, paraya çevir, fabrikanı garajdan yörüngeye kadar büyüt. Google Play'de ücretsiz.">
+<meta property="og:title" content="Cyber Scrap Shredder — Troya Studio">
+<meta property="og:description" content="Hurdayı öğüt, paraya çevir, fabrikanı garajdan uzaya kadar büyüt!">
+<meta property="og:image" content="assets/img/feature.webp">
+<meta name="theme-color" content="#05080f">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var l=localStorage.getItem('lang');if(!l)l=(navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';document.documentElement.lang=l}catch(e){}</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="brand" aria-label="Troya Studio">
+      <img src="assets/img/troya-emblem.webp" alt="" width="44" height="45">
+      <span class="brand__text"><b>TROYA</b><small>STUDIO</small></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#oyun" data-i18n="nav.game">Oyun</a>
+      <a href="#ozellikler" data-i18n="nav.features">Özellikler</a>
+      <a href="#bolgeler" data-i18n="nav.zones">Bölgeler</a>
+      <a href="#galeri" data-i18n="nav.gallery">Galeri</a>
+      <a href="#studyo" data-i18n="nav.studio">Stüdyo</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button data-lang="tr" aria-pressed="true">TR</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn--sm nav__cta" href="https://play.google.com/store/apps/details?id=com.troyastudio.cyberscrapshredder" target="_blank" rel="noopener" data-i18n="cta.play">Şimdi Oyna</a>
+    <button class="nav__burger" id="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/img/feature.webp" data-video>
+    <source src="assets/video/trailer.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+  <div class="hero__content">
+    <span class="eyebrow reveal" data-i18n="hero.eyebrow">TROYA STUDIO SUNAR</span>
+    <h1 class="sr-only">Cyber Scrap Shredder</h1>
+    <img class="hero__logo reveal" src="assets/img/game-logo.webp" alt="Cyber Scrap Shredder" width="1200" height="371">
+    <p class="hero__tag reveal" data-i18n="hero.tag">Hurdayı öğüt, paraya çevir. Fabrikanı paslı bir garajdan yörüngeye kadar büyüt.</p>
+    <div class="hero__actions reveal">
+      <a class="gplay" href="https://play.google.com/store/apps/details?id=com.troyastudio.cyberscrapshredder" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#ffce00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.9 0-2.4l-3.8-2.2Z"/><path fill="#ff3a44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7L13.4 12Z"/><path fill="#00f076" d="M13.4 12 16.8 8.6 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12Z"/></svg>
+        <span><small data-i18n="cta.get">HEMEN İNDİR</small>Google Play</span>
+      </a>
+      <button class="btn btn--ghost" data-open-trailer>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        <span data-i18n="cta.trailer">Fragmanı İzle</span>
+      </button>
+    </div>
+  </div>
+  <a href="#oyun" class="hero__scroll" aria-label="↓"><span></span></a>
+</section>
+
+<!-- ===== ABOUT GAME ===== -->
+<section class="section about" id="oyun">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <span class="eyebrow reveal" data-i18n="about.eyebrow">OYUN HAKKINDA</span>
+      <h2 class="title reveal" data-i18n="about.title">Rahatlatıcı, tatmin edici ve<br><em>durdurulamaz</em> bir fabrika.</h2>
+      <p class="reveal" data-i18n="about.text">Cyber Scrap Shredder bir boşta (idle) fabrika oyunu. Makinelerin hurda üretir, konveyör bandı onları dev öğütücüye taşır ve her parça paraya dönüşür. Kazandığın parayla fabrikanı güçlendir, yeni bölgelerin kilidini aç ve gelirinin katlanarak büyümesini izle.</p>
+      <ul class="stats reveal">
+        <li><b>4</b><span data-i18n="about.s1">Eşsiz bölge</span></li>
+        <li><b>24</b><span data-i18n="about.s2">Özgün makine</span></li>
+        <li><b>x150</b><span data-i18n="about.s3">Gelir çarpanı</span></li>
+      </ul>
+    </div>
+    <div class="about__visual reveal">
+      <div class="phone"><img data-img="shot-01" src="assets/img/shot-01.webp" alt="" loading="lazy"></div>
+      <div class="phone phone--back"><img data-img="shot-04" src="assets/img/shot-04.webp" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="section features" id="ozellikler">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal" data-i18n="feat.eyebrow">ÖZELLİKLER</span>
+      <h2 class="title reveal" data-i18n="feat.title">Üret. Öğüt. <em>Kazan.</em></h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__icon"><img data-img="shot-02" src="assets/img/shot-02.webp" alt="" loading="lazy"></div>
+        <h3 data-i18n="f1.t">Sürükle ve Kur</h3>
+        <p data-i18n="f1.d">Makineni satın al, sahaya sürükle. Yerini değiştir, düzeni sen belirle.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><img data-img="shot-04" src="assets/img/shot-04.webp" alt="" loading="lazy"></div>
+        <h3 data-i18n="f2.t">Sınırsız Yükseltme</h3>
+        <p data-i18n="f2.d">Kesici hızı, hurda değeri, konveyör ve çip tarayıcı. Her yükseltme gelirini gözle görülür artırır.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><img data-img="shot-05" src="assets/img/shot-05.webp" alt="" loading="lazy"></div>
+        <h3 data-i18n="f3.t">Mini Oyunlar</h3>
+        <p data-i18n="f3.d">Tarama bandında çipleri ayıkla, presi tam zamanında indir. Refleksini konuştur.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><img data-img="shot-06" src="assets/img/shot-06.webp" alt="" loading="lazy"></div>
+        <h3 data-i18n="f4.t">Modül &amp; Reaktör</h3>
+        <p data-i18n="f4.d">Modül parçalarını birleştir, x15'e kadar güç kazan. Siber Çekirdek Reaktörü'nü çalıştır.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon card__icon--glyph">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-2.05-4.95L14 10h7V3l-2.64 2.64A8.97 8.97 0 0 0 12 3Zm-1 5v5l4.25 2.52.77-1.28L12.5 12.2V8H11Z" fill="currentColor"/></svg>
+        </div>
+        <h3 data-i18n="f5.t">Sen Yokken Kazan</h3>
+        <p data-i18n="f5.d">Fabrikan hiç durmaz. Geri döndüğünde çevrimdışı kazancını topla.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><img data-img="shot-08" src="assets/img/shot-08.webp" alt="" loading="lazy"></div>
+        <h3 data-i18n="f6.t">Final Bölümü</h3>
+        <p data-i18n="f6.d">Tekillik Çekirdeği'ne ulaş ve üç aşamalı final mücadelesini tamamla.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ZONES ===== -->
+<section class="section zones" id="bolgeler">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal" data-i18n="zones.eyebrow">BÖLGELER</span>
+      <h2 class="title reveal" data-i18n="zones.title">Garajdan <em>yörüngeye.</em></h2>
+    </div>
+    <div class="zones__stage reveal">
+      <div class="zones__media">
+        <img id="zoneImg" src="assets/img/zone-1.webp" alt="" width="720" height="653">
+      </div>
+      <div class="zones__info">
+        <span class="zones__num" id="zoneNum">01</span>
+        <h3 id="zoneName">Paslı Garaj</h3>
+        <span class="zones__mult" id="zoneMult">x1 gelir</span>
+        <p id="zoneDesc">Her şeyin başladığı yer. Birkaç eski makine, bir konveyör ve büyük hayaller.</p>
+        <div class="zones__tabs" role="tablist">
+          <button class="is-active" data-zone="0" role="tab" data-i18n="zt1">01 · Garaj</button>
+          <button data-zone="1" role="tab" data-i18n="zt2">02 · Neon</button>
+          <button data-zone="2" role="tab" data-i18n="zt3">03 · Mezarlık</button>
+          <button data-zone="3" role="tab" data-i18n="zt4">04 · Yörünge</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section gallery" id="galeri">
+  <div class="wrap">
+    <div class="head head--row">
+      <div>
+        <span class="eyebrow reveal" data-i18n="gal.eyebrow">GALERİ</span>
+        <h2 class="title reveal" data-i18n="gal.title">Oyundan <em>kareler.</em></h2>
+      </div>
+      <div class="gallery__nav">
+        <button class="arrow" data-dir="-1" aria-label="‹">‹</button>
+        <button class="arrow" data-dir="1" aria-label="›">›</button>
+      </div>
+    </div>
+  </div>
+  <div class="gallery__track" id="track">
+    <img data-img="shot-01" src="assets/img/shot-01.webp" alt="" loading="lazy">
+    <img data-img="shot-02" src="assets/img/shot-02.webp" alt="" loading="lazy">
+    <img data-img="shot-03" src="assets/img/shot-03.webp" alt="" loading="lazy">
+    <img data-img="shot-04" src="assets/img/shot-04.webp" alt="" loading="lazy">
+    <img data-img="shot-05" src="assets/img/shot-05.webp" alt="" loading="lazy">
+    <img data-img="shot-06" src="assets/img/shot-06.webp" alt="" loading="lazy">
+    <img data-img="shot-07" src="assets/img/shot-07.webp" alt="" loading="lazy">
+    <img data-img="shot-08" src="assets/img/shot-08.webp" alt="" loading="lazy">
+  </div>
+</section>
+
+<!-- ===== TRAILER CTA ===== -->
+<section class="trailer">
+  <img class="trailer__bg" data-img="feature" src="assets/img/feature.webp" alt="" loading="lazy">
+  <div class="trailer__shade"></div>
+  <div class="wrap trailer__inner">
+    <button class="play reveal" data-open-trailer aria-label="▶">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+    </button>
+    <h2 class="title reveal" data-i18n="tr.title">Resmi Fragman</h2>
+    <p class="reveal" data-i18n="tr.text">İlk hurdanı öğütmeye hazır mısın?</p>
+  </div>
+</section>
+
+<!-- ===== STUDIO ===== -->
+<section class="section studio" id="studyo">
+  <div class="wrap studio__grid">
+    <div class="studio__logo reveal">
+      <img src="assets/img/troya-logo.webp" alt="Troya Studio" width="800" height="800" loading="lazy">
+    </div>
+    <div class="studio__text">
+      <span class="eyebrow reveal" data-i18n="st.eyebrow">STÜDYO</span>
+      <h2 class="title reveal">Troya <em>Studio</em></h2>
+      <p class="reveal" data-i18n="st.p1">Troya Studio, mobil oyunlar geliştiren bağımsız bir oyun stüdyosu. Kısa molalarda açıp keyifle oynanan, her dokunuşta tatmin eden oyunlar yapıyoruz.</p>
+      <p class="reveal" data-i18n="st.p2">Cyber Scrap Shredder stüdyomuzun ilk oyunu. Yeni projeler yolda.</p>
+      <div class="studio__games reveal">
+        <div class="mini">
+          <img src="assets/img/game-icon.webp" alt="" width="64" height="64">
+          <div><b>Cyber Scrap Shredder</b><span data-i18n="st.live">Idle · Android · Yayında</span></div>
+        </div>
+        <div class="mini mini--soon">
+          <div class="mini__q">?</div>
+          <div><b data-i18n="st.new">Yeni Oyun</b><span data-i18n="st.soon">Yakında</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DOWNLOAD BAND ===== -->
+<section class="band">
+  <div class="wrap band__inner">
+    <img src="assets/img/game-icon.webp" alt="" width="88" height="88" class="band__icon">
+    <div class="band__text">
+      <h2 data-i18n="band.title">Ücretsiz oyna.</h2>
+      <p data-i18n="band.text">Cyber Scrap Shredder şimdi Google Play'de.</p>
+    </div>
+    <a class="gplay" href="https://play.google.com/store/apps/details?id=com.troyastudio.cyberscrapshredder" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#ffce00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.9 0-2.4l-3.8-2.2Z"/><path fill="#ff3a44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7L13.4 12Z"/><path fill="#00f076" d="M13.4 12 16.8 8.6 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12Z"/></svg>
+      <span><small data-i18n="cta.get">HEMEN İNDİR</small>Google Play</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a href="#top" class="brand">
+      <img src="assets/img/troya-emblem.webp" alt="" width="44" height="45">
+      <span class="brand__text"><b>TROYA</b><small>STUDIO</small></span>
+    </a>
+    <nav class="footer__links">
+      <a href="#oyun" data-i18n="nav.game">Oyun</a>
+      <a href="#ozellikler" data-i18n="nav.features">Özellikler</a>
+      <a href="#bolgeler" data-i18n="nav.zones">Bölgeler</a>
+      <a href="#studyo" data-i18n="nav.studio">Stüdyo</a>
+    </nav>
+    <p class="footer__copy" data-i18n="foot">© <span class="year">2026</span> Troya Studio. Tüm hakları saklıdır.<br>Google Play ve Google Play logosu Google LLC'nin ticari markalarıdır.</p>
+  </div>
+</footer>
+
+<!-- Trailer modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__box">
+    <button class="modal__close" id="modalClose" aria-label="×">×</button>
+    <video id="modalVideo" controls playsinline preload="none" poster="assets/img/feature.webp" data-video>
+      <source src="assets/video/trailer.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
